@@ -15,7 +15,7 @@ This repository hosts critical projects for building end-to-end transparency eco
 - [tessera](https://github.com/transparency-dev/tessera) - a Go library for building tile-based transparency logs
 - [tesseract](https://github.com/transparency-dev/tesseract) - An implementation of the Static CT API based on Tessera
 - [witness](https://github.com/transparency-dev/witness) - Libraries and binaries for running witnesses for verifiable logs
-- [armored-witness](https://github.com/transparency-dev/armored-witness) - A plug and play witness solution intended to kick-start a cross-ecosystem witness network
+- [witness-network](https://github.com/transparency-dev/witness-network) - Configs and related material for the public [Witness Network](https://witness-network.org/)
 
 ## ⚒️ Related Projects
 
